@@ -3800,11 +3800,28 @@
           (line.includes(x.home) && line.includes(x.away))
         );
         if (!m) return;
-        const sc = extractScoreFromLine(line, m);
+        const cleanedLine = line.replace(/\*\*/g, '');
+        const sc = extractScoreFromLine(cleanedLine, m);
         if (!sc) return;
-        let hth = '', hta = '';
-        const htM = line.match(/半场\s*(\d{1,2})\s*[:\-]\s*(\d{1,2})/);
-        if (htM) { hth = parseInt(htM[1], 10); hta = parseInt(htM[2], 10); }
+        let hth = matchResults[m.id]?.htHome ?? '';
+        let hta = matchResults[m.id]?.htAway ?? '';
+        const htM = cleanedLine.match(/(?:半场|半|HT)\s*[:：]?\s*(\d{1,2})\s*[:\-]\s*(\d{1,2})/i);
+        if (htM) {
+          hth = parseInt(htM[1], 10);
+          hta = parseInt(htM[2], 10);
+        } else {
+          // Support Markdown table "| **5:0** | 3:0 |" or "4:1 (2:1)" where 2nd score pair is half-time
+          const allPairs = [...cleanedLine.matchAll(/(?<!\d)(\d{1,2})\s*[:\-]\s*(\d{1,2})(?!\d)/g)]
+            .filter(pm => {
+              const s1 = pm[1], s2 = pm[2];
+              if ((s1.length === 2 && s1.startsWith('0')) || (s2.length === 2 && s2.startsWith('0'))) return false;
+              return parseInt(s1, 10) <= 12 && parseInt(s2, 10) <= 12;
+            });
+          if (allPairs.length >= 2) {
+            hth = parseInt(allPairs[1][1], 10);
+            hta = parseInt(allPairs[1][2], 10);
+          }
+        }
         matchResults[m.id] = { ...(matchResults[m.id] || {}), homeGoals: sc.hg, awayGoals: sc.ag, htHome: hth, htAway: hta };
         settledLegs += settleReviewLegsFromScore(m, sc.hg, sc.ag, hth === '' ? null : hth, hta === '' ? null : hta);
         matched++;
@@ -3814,6 +3831,7 @@
         renderMatchList();
         renderAnalysisWorkspace();
         renderRecommendedCombos();
+        renderAllMatchDigest();
         closeModal();
         showToast(`已同步 ${matched} 场完场比分` + (settledLegs > 0 ? `，自动核对 ${settledLegs} 条复盘记录` : ''));
       } else {
