@@ -2035,12 +2035,23 @@
         upsetTone = 'bg-amber-500/15 text-amber-300 border border-amber-500/40';
       }
 
-      // Recommended JC Direction & High-Frequency Scorelines
+      // Recommended JC Direction & High-Frequency Scorelines (including Draw Signal detection)
+      const isDrawSignal = (probD >= 29 && Math.abs(probH - probA) <= 10)
+        || (p.instD <= 2.95 && probD >= 29 && probH < 50 && probA < 50)
+        || (probD >= probH && probD >= probA);
       let recPrimary = '';
       let recSecondary = '';
       let scores = [];
 
-      if (m.handicap <= -3) {
+      if (isDrawSignal && m.handicap > -2 && m.handicap < 2) {
+        recPrimary = '平局';
+        recSecondary = probH >= probA ? '双平（胜/平）' : '平 / 客不败';
+        scores = [
+          { score: '1-1', pct: '22%' },
+          { score: '0-0', pct: '18%' },
+          { score: '2-2', pct: '11%' }
+        ];
+      } else if (m.handicap <= -3) {
         recPrimary = '让胜 / 让平（关注净胜球门槛）';
         recSecondary = '高赔博让平';
         scores = [
@@ -2217,7 +2228,7 @@
 
       const allScores = [...winScores, ...drawScores, ...lossScores];
       // Scoreline alignment: 2 Primary-Direction High-Freq Scores + 1 Hedge/1-Goal Tolerance Score + Deep-Handicap "Other" support
-      const primaryDir = (probH >= probA && probH >= probD) ? 'H' : (probA >= probH && probA >= probD) ? 'A' : 'D';
+      const primaryDir = isDrawSignal ? 'D' : ((probH >= probA && probH >= probD) ? 'H' : (probA >= probH && probA >= probD) ? 'A' : 'D');
       const isDeepHome = m.handicap <= -2 || probH >= 75;
       const isDeepAway = m.handicap >= 2 || probA >= 75;
       function scoreAlignWeight(lbl) {
@@ -2316,7 +2327,7 @@
         p, initImp, instImp,
         dH, dD, dA,
         marketSignal, signalTone, oddsNarrative,
-        probH, probD, probA,
+        probH, probD, probA, isDrawSignal,
         hcProbH, hcProbD, hcProbA, recHandicap,
         upsetScore, upsetLevel, upsetTone,
         recPrimary, recSecondary,
@@ -4455,7 +4466,7 @@
         const a = computeAnalysis(m);
         const res = matchResults[m.id];
         const hasScore = res && res.homeGoals !== '' && res.awayGoals !== undefined && res.awayGoals !== '';
-        const predSpf = a.probH >= a.probA && a.probH >= a.probD ? '主胜' : a.probD >= a.probH && a.probD >= a.probA ? '平局' : '客胜';
+        const predSpf = a.isDrawSignal ? '平局' : (a.probH >= a.probA ? '主胜' : '客胜');
         const predHtft = a.topHtft.map(h => h.label);
         const predScores = a.scores.map(s => s.score.replace('-', ':'));
 
