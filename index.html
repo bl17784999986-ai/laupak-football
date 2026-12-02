@@ -585,7 +585,7 @@
           <span class="inline-flex items-center gap-1"><span class="w-2 h-2 rounded-full bg-sky-400"></span>今日 (2026-11-22)</span>
           <span class="inline-flex items-center gap-1"><span class="w-2 h-2 rounded-full bg-slate-600"></span>暂无开盘</span>
         </div>
-        <button id="btnCalGoToday" type="button" class="px-2.5 py-1 rounded-lg bg-slate-800 hover:bg-slate-700 text-sky-300 font-medium transition">跳转到今日 (11-24)</button>
+        <button id="btnCalGoToday" type="button" class="px-2.5 py-1 rounded-lg bg-slate-800 hover:bg-slate-700 text-sky-300 font-medium transition">跳转到今日</button>
       </div>
     </div>
   </div>
@@ -1610,9 +1610,14 @@
 
     const TUESDAY24_MATCHES = [{"id": "tue24_001", "code": "周二 001", "league": "亚冠", "group": "官方竞彩", "kickoff": "15:45", "cutoff": "15:45", "status": "已完场", "home": "纽喷气机", "away": "柏太阳神", "homeRank": 16, "awayRank": 4, "handicap": 1, "odds0": {"h": 9.0, "d": 7.4, "a": 1.12}, "oddsHc": {"h": 4.25, "d": 4.9, "a": 1.43}, "initEuro": {"h": 8.5, "d": 7.0, "a": 1.15}, "instEuro": {"h": 9.0, "d": 7.4, "a": 1.12}, "asianInit": "让(+1) 0.90", "asianInst": "让(+1) 0.88", "homeForm": ["L", "L", "L", "L", "W"], "awayForm": ["W", "W", "D", "W", "W"], "homeStats": "纽喷气机（排名 #16），已同步官方赔率与赛果。", "awayStats": "柏太阳神（排名 #4），已同步官方赔率与赛果。", "homeInjuries": "暂无重大伤停补充。", "awayInjuries": "暂无重大伤停补充。", "h2h": "纽喷气机 vs 柏太阳神：官方赔率 9.00/7.40/1.12（让球 +1）。", "homeMotiv": 70, "awayMotiv": 84, "motivationNote": "官方即时赔率 9.00/7.40/1.12（让球 +1）。"}, {"id": "tue24_002", "code": "周二 002", "league": "亚冠", "group": "官方竞彩", "kickoff": "18:00", "cutoff": "18:00", "status": "已完场", "home": "大田市民", "away": "北京国安", "homeRank": 10, "awayRank": "--", "handicap": -1, "odds0": {"h": 1.4, "d": 4.3, "a": 5.2}, "oddsHc": {"h": 2.25, "d": 3.55, "a": 2.42}, "initEuro": {"h": 1.45, "d": 4.2, "a": 5.0}, "instEuro": {"h": 1.4, "d": 4.3, "a": 5.2}, "asianInit": "让(-1) 0.90", "asianInst": "让(-1) 0.88", "homeForm": ["W", "D", "W", "L", "W"], "awayForm": ["W", "L", "W", "L", "D"], "homeStats": "大田市民（排名 #10），已同步官方赔率与赛果。", "awayStats": "北京国安，残阵出征（张玉宁、塞尔吉尼奥等缺阵）。", "homeInjuries": "暂无重大伤停补充。", "awayInjuries": "张玉宁、塞尔吉尼奥、斯帕吉奇缺阵，拉莫斯停赛。", "h2h": "大田市民 vs 北京国安：官方赔率 1.40/4.30/5.20（让球 -1）。", "homeMotiv": 82, "awayMotiv": 72, "motivationNote": "官方即时赔率 1.40/4.30/5.20（让球 -1）。"}, {"id": "tue24_003", "code": "周二 003", "league": "亚冠", "group": "官方竞彩", "kickoff": "20:15", "cutoff": "20:15", "status": "已完场", "home": "上海海港", "away": "布里兰", "homeRank": 6, "awayRank": "--", "handicap": -1, "odds0": {"h": 1.77, "d": 3.6, "a": 3.38}, "oddsHc": {"h": 3.42, "d": 3.55, "a": 1.77}, "initEuro": {"h": 1.8, "d": 3.55, "a": 3.3}, "instEuro": {"h": 1.77, "d": 3.6, "a": 3.38}, "asianInit": "让(-1) 0.90", "asianInst": "让(-1) 0.88", "homeForm": ["W", "W", "D", "W", "L"], "awayForm": ["D", "L", "W", "D", "L"], "homeStats": "上海海港（排名 #6），已同步官方赔率与赛果。", "awayStats": "布里兰，已同步官方赔率与赛果。", "homeInjuries": "阵容较为齐整。", "awayInjuries": "暂无重大伤停补充。", "h2h": "上海海港 vs 布里兰：官方赔率 1.77/3.60/3.38（让球 -1）。", "homeMotiv": 82, "awayMotiv": 74, "motivationNote": "官方即时赔率 1.77/3.60/3.38（让球 -1）。"}, {"id": "tue24_004", "code": "周二 004", "league": "欧冠", "group": "官方竞彩", "kickoff": "01:45", "cutoff": "01:45", "status": "未开赛", "home": "加拉塔萨", "away": "维拉", "homeRank": 18, "awayRank": 6, "handicap": 1, "odds0": {"h": 2.58, "d": 3.75, "a": 2.06}, "oddsHc": {"h": 1.54, "d": 4.25, "a": 3.92}, "initEuro": {"h": 2.62, "d": 3.75, "a": 2.02}, "instEuro": {"h": 2.58, "d": 3.75, "a": 2.06}, "asianInit": "让(+1) 0.90", "asianInst": "让(+1) 0.88", "homeForm": ["W", "D", "W", "L", "W"], "awayForm": ["W", "W", "D", "W", "L"], "homeStats": "加拉塔萨（排名 #18），已同步 500彩票网最新官方赔率与排名定位。", "awayStats": "维拉（排名 #6），已同步 500彩票网最新官方赔率与排名定位。", "homeInjuries": "暂无重大伤停补充，可在沙盘微调战意与赔率。", "awayInjuries": "暂无重大伤停补充，可在沙盘微调战意与赔率。", "h2h": "加拉塔萨 vs 维拉：已接入官方胜平负（2.58/3.75/2.06）及让球（+1）实时赔率。", "homeMotiv": 78, "awayMotiv": 82, "motivationNote": "官方即时赔率 2.58/3.75/2.06（让球 +1），可在上方沙盘结合临场阵容微调推演。"}, {"id": "tue24_005", "code": "周二 005", "league": "欧冠", "group": "官方竞彩", "kickoff": "01:45", "cutoff": "01:45", "status": "未开赛", "home": "博德闪耀", "away": "LASK林茨", "homeRank": 25, "awayRank": 16, "handicap": -1, "odds0": {"h": 1.37, "d": 4.8, "a": 4.98}, "oddsHc": {"h": 2.05, "d": 3.95, "a": 2.51}, "initEuro": {"h": 1.4, "d": 4.75, "a": 4.85}, "instEuro": {"h": 1.37, "d": 4.8, "a": 4.98}, "asianInit": "让(-1) 0.90", "asianInst": "让(-1) 0.86", "homeForm": ["W", "W", "D", "W", "L"], "awayForm": ["D", "L", "W", "L", "D"], "homeStats": "博德闪耀（排名 #25），已同步 500彩票网最新官方赔率与排名定位。", "awayStats": "LASK林茨（排名 #16），已同步 500彩票网最新官方赔率与排名定位。", "homeInjuries": "暂无重大伤停补充，可在沙盘微调战意与赔率。", "awayInjuries": "暂无重大伤停补充，可在沙盘微调战意与赔率。", "h2h": "博德闪耀 vs LASK林茨：已接入官方胜平负（1.37/4.80/4.98）及让球（-1）实时赔率。", "homeMotiv": 84, "awayMotiv": 72, "motivationNote": "官方即时赔率 1.37/4.80/4.98（让球 -1），可在上方沙盘结合临场阵容微调推演。"}, {"id": "tue24_006", "code": "周二 006", "league": "欧冠", "group": "官方竞彩", "kickoff": "04:00", "cutoff": "04:00", "status": "未开赛", "home": "科莫", "away": "雅典AEK", "homeRank": 4, "awayRank": 30, "handicap": -2, "odds0": {"h": 1.17, "d": 5.95, "a": 8.6}, "oddsHc": {"h": 2.48, "d": 4.2, "a": 2.01}, "initEuro": {"h": 1.2, "d": 5.8, "a": 8.2}, "instEuro": {"h": 1.17, "d": 5.95, "a": 8.6}, "asianInit": "让(-2) 0.92", "asianInst": "让(-2) 0.88", "homeForm": ["W", "W", "W", "D", "W"], "awayForm": ["L", "D", "L", "W", "L"], "homeStats": "科莫（排名 #4），已同步 500彩票网最新官方赔率与排名定位。", "awayStats": "雅典AEK（排名 #30），已同步 500彩票网最新官方赔率与排名定位。", "homeInjuries": "暂无重大伤停补充，可在沙盘微调战意与赔率。", "awayInjuries": "暂无重大伤停补充，可在沙盘微调战意与赔率。", "h2h": "科莫 vs 雅典AEK：已接入官方胜平负（1.17/5.95/8.60）及让球（-2）实时赔率。", "homeMotiv": 86, "awayMotiv": 68, "motivationNote": "官方即时赔率 1.17/5.95/8.60（让球 -2），可在上方沙盘结合临场阵容微调推演。"}, {"id": "tue24_007", "code": "周二 007", "league": "欧冠", "group": "官方竞彩", "kickoff": "04:00", "cutoff": "04:00", "status": "未开赛", "home": "莱红牛", "away": "朗斯", "homeRank": 29, "awayRank": 33, "handicap": -1, "odds0": {"h": 1.26, "d": 5.4, "a": 6.25}, "oddsHc": {"h": 1.77, "d": 4.05, "a": 3.05}, "initEuro": {"h": 1.28, "d": 5.3, "a": 6.1}, "instEuro": {"h": 1.26, "d": 5.4, "a": 6.25}, "asianInit": "让(-1) 0.90", "asianInst": "让(-1) 0.86", "homeForm": ["W", "L", "W", "D", "W"], "awayForm": ["L", "D", "L", "W", "L"], "homeStats": "莱红牛（排名 #29），已同步 500彩票网最新官方赔率与排名定位。", "awayStats": "朗斯（排名 #33），已同步 500彩票网最新官方赔率与排名定位。", "homeInjuries": "暂无重大伤停补充，可在沙盘微调战意与赔率。", "awayInjuries": "暂无重大伤停补充，可在沙盘微调战意与赔率。", "h2h": "莱红牛 vs 朗斯：已接入官方胜平负（1.26/5.40/6.25）及让球（-1）实时赔率。", "homeMotiv": 84, "awayMotiv": 70, "motivationNote": "官方即时赔率 1.26/5.40/6.25（让球 -1），可在上方沙盘结合临场阵容微调推演。"}, {"id": "tue24_008", "code": "周二 008", "league": "欧冠", "group": "官方竞彩", "kickoff": "04:00", "cutoff": "04:00", "status": "未开赛", "home": "阿森纳", "away": "多特蒙德", "homeRank": 3, "awayRank": 12, "handicap": -1, "odds0": {"h": 1.25, "d": 4.8, "a": 7.6}, "oddsHc": {"h": 1.9, "d": 3.5, "a": 3.05}, "initEuro": {"h": 1.28, "d": 4.75, "a": 7.3}, "instEuro": {"h": 1.25, "d": 4.8, "a": 7.6}, "asianInit": "让(-1) 0.90", "asianInst": "让(-1) 0.85", "homeForm": ["W", "W", "D", "W", "W"], "awayForm": ["W", "L", "W", "D", "L"], "homeStats": "阿森纳（排名 #3），已同步 500彩票网最新官方赔率与排名定位。", "awayStats": "多特蒙德（排名 #12），已同步 500彩票网最新官方赔率与排名定位。", "homeInjuries": "暂无重大伤停补充，可在沙盘微调战意与赔率。", "awayInjuries": "暂无重大伤停补充，可在沙盘微调战意与赔率。", "h2h": "阿森纳 vs 多特蒙德：已接入官方胜平负（1.25/4.80/7.60）及让球（-1）实时赔率。", "homeMotiv": 86, "awayMotiv": 76, "motivationNote": "官方即时赔率 1.25/4.80/7.60（让球 -1），可在上方沙盘结合临场阵容微调推演。"}, {"id": "tue24_009", "code": "周二 009", "league": "欧冠", "group": "官方竞彩", "kickoff": "04:00", "cutoff": "04:00", "status": "未开赛", "home": "曼城", "away": "那不勒斯", "homeRank": 7, "awayRank": 27, "handicap": -2, "odds0": {"h": 1.18, "d": 5.75, "a": 8.5}, "oddsHc": {"h": 2.6, "d": 4.2, "a": 1.94}, "initEuro": {"h": 1.2, "d": 5.6, "a": 8.2}, "instEuro": {"h": 1.18, "d": 5.75, "a": 8.5}, "asianInit": "让(-2) 0.92", "asianInst": "让(-2) 0.88", "homeForm": ["W", "W", "D", "W", "W"], "awayForm": ["L", "W", "L", "D", "W"], "homeStats": "曼城（排名 #7），已同步 500彩票网最新官方赔率与排名定位。", "awayStats": "那不勒斯（排名 #27），已同步 500彩票网最新官方赔率与排名定位。", "homeInjuries": "暂无重大伤停补充，可在沙盘微调战意与赔率。", "awayInjuries": "暂无重大伤停补充，可在沙盘微调战意与赔率。", "h2h": "曼城 vs 那不勒斯：已接入官方胜平负（1.18/5.75/8.50）及让球（-2）实时赔率。", "homeMotiv": 86, "awayMotiv": 70, "motivationNote": "官方即时赔率 1.18/5.75/8.50（让球 -2），可在上方沙盘结合临场阵容微调推演。"}, {"id": "tue24_010", "code": "周二 010", "league": "欧冠", "group": "官方竞彩", "kickoff": "04:00", "cutoff": "04:00", "status": "未开赛", "home": "布拉迪斯", "away": "贝蒂斯", "homeRank": 36, "awayRank": 11, "handicap": 2, "odds0": {"h": 9.9, "d": 6.2, "a": 1.14}, "oddsHc": {"h": 2.1, "d": 4.15, "a": 2.37}, "initEuro": {"h": 9.5, "d": 6.0, "a": 1.16}, "instEuro": {"h": 9.9, "d": 6.2, "a": 1.14}, "asianInit": "让(+2) 0.90", "asianInst": "让(+2) 0.86", "homeForm": ["L", "L", "D", "L", "L"], "awayForm": ["W", "W", "D", "W", "W"], "homeStats": "布拉迪斯（排名 #36），已同步 500彩票网最新官方赔率与排名定位。", "awayStats": "贝蒂斯（排名 #11），已同步 500彩票网最新官方赔率与排名定位。", "homeInjuries": "暂无重大伤停补充，可在沙盘微调战意与赔率。", "awayInjuries": "暂无重大伤停补充，可在沙盘微调战意与赔率。", "h2h": "布拉迪斯 vs 贝蒂斯：已接入官方胜平负（9.90/6.20/1.14）及让球（+2）实时赔率。", "homeMotiv": 65, "awayMotiv": 86, "motivationNote": "官方即时赔率 9.90/6.20/1.14（让球 +2），可在上方沙盘结合临场阵容微调推演。"}, {"id": "tue24_011", "code": "周二 011", "league": "欧冠", "group": "官方竞彩", "kickoff": "04:00", "cutoff": "04:00", "status": "未开赛", "home": "费耶诺德", "away": "波尔图", "homeRank": 32, "awayRank": 26, "handicap": 1, "odds0": {"h": 2.72, "d": 3.5, "a": 2.06}, "oddsHc": {"h": 1.56, "d": 4.0, "a": 4.05}, "initEuro": {"h": 2.78, "d": 3.45, "a": 2.02}, "instEuro": {"h": 2.72, "d": 3.5, "a": 2.06}, "asianInit": "让(+1) 0.90", "asianInst": "让(+1) 0.88", "homeForm": ["L", "W", "D", "L", "W"], "awayForm": ["W", "D", "W", "L", "W"], "homeStats": "费耶诺德（排名 #32），已同步 500彩票网最新官方赔率与排名定位。", "awayStats": "波尔图（排名 #26），已同步 500彩票网最新官方赔率与排名定位。", "homeInjuries": "暂无重大伤停补充，可在沙盘微调战意与赔率。", "awayInjuries": "暂无重大伤停补充，可在沙盘微调战意与赔率。", "h2h": "费耶诺德 vs 波尔图：已接入官方胜平负（2.72/3.50/2.06）及让球（+1）实时赔率。", "homeMotiv": 78, "awayMotiv": 80, "motivationNote": "官方即时赔率 2.72/3.50/2.06（让球 +1），可在上方沙盘结合临场阵容微调推演。"}];
 
-    let activeDate = '2026-11-24';
-    let calViewYear = 2026;
-    let calViewMonth = 10; // 0-indexed: 10 = November
+    function getTodayStr() {
+      const now = new Date();
+      const bj = new Date(now.getTime() + (now.getTimezoneOffset() + 480) * 60000);
+      return `${bj.getFullYear()}-${String(bj.getMonth() + 1).padStart(2, '0')}-${String(bj.getDate()).padStart(2, '0')}`;
+    }
+    let activeDate = getTodayStr();
+    let calViewYear = parseInt(activeDate.slice(0, 4), 10);
+    let calViewMonth = parseInt(activeDate.slice(5, 7), 10) - 1;
     let issuesByDate = {
       '2026-11-15': JSON.parse(JSON.stringify(BASE_MATCHES)),
       '2026-11-16': JSON.parse(JSON.stringify(MONDAY_MATCHES)),
@@ -1638,11 +1643,23 @@
           const parsed = JSON.parse(savedIssues);
           Object.keys(parsed).forEach(d => {
             if (Array.isArray(parsed[d]) && parsed[d].length > 0) {
-              issuesByDate[d] = parsed[d];
+              // Migrate legacy non-date-scoped live_ IDs to date-scoped IDs
+              issuesByDate[d] = parsed[d].map(m => {
+                if (m && m.id && m.id.startsWith('live_')) {
+                  return { ...m, id: `${d}_${(m.code || m.id.slice(5)).replace(/\s+/g, '')}` };
+                }
+                return m;
+              });
             }
           });
         }
       }
+      if (!issuesByDate[activeDate] || !issuesByDate[activeDate].length) {
+        const allDates = Object.keys(issuesByDate).filter(d => Array.isArray(issuesByDate[d]) && issuesByDate[d].length > 0).sort();
+        if (allDates.length) activeDate = allDates[allDates.length - 1];
+      }
+      calViewYear = parseInt(activeDate.slice(0, 4), 10);
+      calViewMonth = parseInt(activeDate.slice(5, 7), 10) - 1;
     } catch (e) {}
 
     function saveIssuesByDate() {
@@ -1773,10 +1790,25 @@
       if (savedRev) reviewRecords = JSON.parse(savedRev);
       const savedMiss = localStorage.getItem('jc_sim_miss_notes_v1');
       if (savedMiss) missReasons = JSON.parse(savedMiss);
+      function isMatchStartedForDate(m, dateStr) {
+        const [hh, mm] = (m.kickoff || '00:00').split(':').map(Number);
+        const [ay, am, ad] = dateStr.split('-').map(Number);
+        const baseDate = new Date(ay, am - 1, ad);
+        const activeWd = baseDate.getDay();
+        const wdMap = { '周日': 0, '周一': 1, '周二': 2, '周三': 3, '周四': 4, '周五': 5, '周六': 6 };
+        const codeWdMatch = (m.code || '').match(/^(周[日一二三四五六])/);
+        const codeWd = codeWdMatch ? wdMap[codeWdMatch[1]] : activeWd;
+        const wdOffset = (codeWd - activeWd + 7) % 7;
+        const kickoffDate = new Date(ay, am - 1, ad + wdOffset + (hh < 11 ? 1 : 0), hh, mm, 0);
+        return new Date() >= kickoffDate;
+      }
+
       const savedRes = localStorage.getItem('jc_sim_results_v1');
       if (savedRes) {
         const parsedRes = JSON.parse(savedRes);
         Object.keys(parsedRes).forEach(k => {
+          // Drop legacy cross-week colliding live_ keys; keep date-scoped & built-in keys
+          if (k.startsWith('live_')) return;
           const r = parsedRes[k];
           if (r && Number(r.homeGoals) <= 12 && Number(r.awayGoals) <= 12) {
             matchResults[k] = r;
@@ -3348,11 +3380,15 @@
       showToast(val ? '已保存国内云函数接口地址，点击「同步实时赔率」即可测试' : '已清除云函数接口地址');
     });
 
-    function mergeIssueMatches(existingList, incomingList) {
+    function mergeIssueMatches(existingList, incomingList, dateStr = '') {
       const merged = Array.isArray(existingList) ? [...existingList] : [];
       const normCode = (c) => (c || '').replace(/\s+/g, '');
-      (incomingList || []).forEach(inc => {
-        if (!inc || !inc.home || !inc.away) return;
+      (incomingList || []).forEach(rawInc => {
+        if (!rawInc || !rawInc.home || !rawInc.away) return;
+        const scopedId = (dateStr && rawInc.id && rawInc.id.startsWith('live_'))
+          ? `${dateStr}_${normCode(rawInc.code || rawInc.id.slice(5))}`
+          : rawInc.id;
+        const inc = { ...rawInc, id: scopedId };
         const idx = merged.findIndex(x => (inc.id && x.id === inc.id) || (inc.code && x.code && normCode(x.code) === normCode(inc.code)));
         if (idx >= 0) {
           merged[idx] = { ...merged[idx], ...inc, id: merged[idx].id };
@@ -3375,7 +3411,7 @@
         });
         Object.keys(data.issuesByDate).forEach(d => {
           if (Array.isArray(data.issuesByDate[d]) && data.issuesByDate[d].length > 0) {
-            issuesByDate[d] = mergeIssueMatches(issuesByDate[d], data.issuesByDate[d]);
+            issuesByDate[d] = mergeIssueMatches(issuesByDate[d], data.issuesByDate[d], d);
             syncedDates++;
           }
         });
@@ -3406,15 +3442,17 @@
           const hta = (r.htAway === '' || r.htAway === undefined || r.htAway === null) ? null : parseInt(r.htAway, 10);
           const normKey = mid.replace(/\s+/g, '');
           let matched = false;
-          for (const d of Object.keys(issuesByDate)) {
+          const sortedDatesDesc = Object.keys(issuesByDate).sort().reverse();
+          for (const d of sortedDatesDesc) {
             const m = (issuesByDate[d] || []).find(x =>
               x.id === mid ||
-              (x.code && x.code.replace(/\s+/g, '') === normKey) ||
-              (normKey.includes('_') && cleanTeam(x.home) && normKey.includes(cleanTeam(x.home)) && normKey.includes(cleanTeam(x.away)))
+              ((x.code && x.code.replace(/\s+/g, '') === normKey) && isMatchStartedForDate(x, d)) ||
+              (normKey.includes('_') && cleanTeam(x.home) && normKey.includes(cleanTeam(x.home)) && normKey.includes(cleanTeam(x.away)) && isMatchStartedForDate(x, d))
             );
             if (m) {
               applyResultToMatch(m, hg, ag, hth, hta, r.officialSp);
               matched = true;
+              if (!mid.includes(d)) break;
             }
           }
           if (!matched) {
@@ -3429,13 +3467,17 @@
           const normCode = (r.code || '').replace(/\s+/g, '');
           const hKey = cleanTeam(r.home);
           const aKey = cleanTeam(r.away);
-          for (const d of Object.keys(issuesByDate)) {
+          const sortedDatesDesc = Object.keys(issuesByDate).sort().reverse();
+          for (const d of sortedDatesDesc) {
             const m = (issuesByDate[d] || []).find(x =>
-              (normCode && x.code && x.code.replace(/\s+/g, '') === normCode) ||
-              (hKey && aKey && cleanTeam(x.home).includes(hKey.slice(0, 2)) && cleanTeam(x.away).includes(aKey.slice(0, 2)) && cleanTeam(x.home) === hKey && cleanTeam(x.away) === aKey)
+              isMatchStartedForDate(x, d) && (
+                (normCode && x.code && x.code.replace(/\s+/g, '') === normCode) ||
+                (hKey && aKey && cleanTeam(x.home) === hKey && cleanTeam(x.away) === aKey)
+              )
             );
             if (m) {
               applyResultToMatch(m, parseInt(r.hg, 10), parseInt(r.ag, 10), r.hth ?? null, r.hta ?? null);
+              break;
             }
           }
         });
@@ -3487,7 +3529,7 @@
         if (data.issuesByDate && typeof data.issuesByDate === 'object') {
           Object.keys(data.issuesByDate).forEach(d => {
             if (Array.isArray(data.issuesByDate[d]) && data.issuesByDate[d].length > 0) {
-              issuesByDate[d] = mergeIssueMatches(issuesByDate[d], data.issuesByDate[d]);
+              issuesByDate[d] = mergeIssueMatches(issuesByDate[d], data.issuesByDate[d], d);
               syncedDates++;
             }
           });
@@ -4349,7 +4391,7 @@
       const firstDay = new Date(calViewYear, calViewMonth, 1).getDay(); // 0=Sun..6=Sat
       const mondayOffset = (firstDay + 6) % 7;
       const daysInMonth = new Date(calViewYear, calViewMonth + 1, 0).getDate();
-      const todayStr = '2026-11-24';
+      const todayStr = getTodayStr();
 
       let cells = [];
       for (let i = 0; i < mondayOffset; i++) {
